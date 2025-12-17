@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "268273725752",
+    "project_id": "portfolio-generator-a0c24",
+    "storage_bucket": "portfolio-generator-a0c24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268273725752:android:9772beadb0516e1f9811cd",
+        "android_client_info": {
+          "package_name": "com.example.portfoliogenerator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpfjeO8FvDKK-PHSVPUFWS9OWPVVysYyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
